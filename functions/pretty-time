@@ -5,7 +5,8 @@ if (( $# == 0 )); then
 	return 1
 fi
 
-local human total_seconds=$1
+local human
+local -i total_seconds=$1
 local days=$(( total_seconds / 60 / 60 / 24 ))
 local hours=$(( total_seconds / 60 / 60 % 24 ))
 local minutes=$(( total_seconds / 60 % 60 ))
